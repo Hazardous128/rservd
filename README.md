@@ -597,12 +597,14 @@ essentials and check every assumption at the door.
 
 - **Project:** KernelFlare
 - **Server source:**
+
 Deepseek: `http://kernelflare.c-om.net` on the KernelFlare Tailscale
+
 Hazard: here
 - **Bug reports:** `kernelflare@gmail.com`
 - **Project page:** `kernelflare.c-om.net`
 
-The original of code was presented by Tony Banters (c-httpd.c)
+The original of code was presented by [Tony Banters](https://github.com/tonybanters) (c-httpd.c)
 
 The original of this documentation were written by
 DeepSeek.
